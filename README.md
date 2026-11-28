@@ -73,15 +73,12 @@
 
 ---
 
-### ✦ Connect & Support
+### ✦ Connect
 
 <div align="center">
 
-<a href="https://www.youtube.com/c/dimscraft112" target="_blank">
+<a href="https://www.youtube.com/@dimscraft112" target="_blank">
   <img src="https://img.shields.io/badge/YouTube-dimscraft112-161B22?style=for-the-badge&logo=youtube&logoColor=FF4D4D" alt="YouTube dimscraft112" />
-</a>
-<a href="https://www.buymeacoffee.com/dims-n" target="_blank">
-  <img src="https://img.shields.io/badge/Buy_Me_a_Coffee-dims--n-161B22?style=for-the-badge&logo=buymeacoffee&logoColor=F5D0A9" alt="Buy Me a Coffee" />
 </a>
 
 <br/><br/>

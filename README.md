@@ -53,8 +53,8 @@
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=Dims-N&show_icons=true&theme=tokyonight&bg_color=0d1117&title_color=f5d0a9&icon_color=e06c75&text_color=c9d1d9&hide_border=true" height="165" alt="Dims-N GitHub Stats" />
-<img src="https://streak-stats.demolab.com?user=Dims-N&theme=tokyonight&background=0d1117&stroke=3b1219&ring=e06c75&fire=f5d0a9&currStreakLabel=f5d0a9&hide_border=true" height="165" alt="Dims-N GitHub Streak" />
+<img src="https://github-readme-stats-fast.vercel.app/api?username=Dims-N&show_icons=true&theme=tokyonight&bg_color=0d1117&title_color=f5d0a9&icon_color=e06c75&text_color=c9d1d9&hide_border=true" height="165" alt="Dims-N GitHub Stats" />
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=Dims-N&theme=tokyonight&background=0d1117&stroke=3b1219&ring=e06c75&fire=f5d0a9&currStreakLabel=f5d0a9&hide_border=true" height="165" alt="Dims-N GitHub Streak" />
 
 </div>
 
